@@ -1,0 +1,51 @@
+ID_Pedido,ID_Restaurante,Nombre_Restaurante,Gasto_Total,ID_Cliente,Nombre,Apellido,Direccion,Nodo_Mapa,Pago
+P001,R10,La Italiana,25.5,C01,Sofía,García,Calle Mayor 12,N01,Tarjeta
+P002,R12,El Griego,18.9,C02,Javier,Martínez,Av. Libertad 34,N02,Efectivo
+P003,R11,Burger King,32.0,C03,Laura,Rodríguez,Plaza Central 5,N03,Tarjeta
+P004,R10,La Italiana,15.75,C04,Miguel,Fernández,Paseo del Río 8,N04,Efectivo
+P005,R13,Tacos Loco,40.1,C05,Ana,López,Calle Sol 21,N05,Tarjeta
+P006,R12,El Griego,22.3,C06,David,Pérez,Av. del Parque 15,N06,Efectivo
+P007,R11,Burger King,9.99,C07,María,Gómez,Ronda de Valencia 7,N07,Tarjeta
+P008,R13,Tacos Loco,28.5,C08,Carlos,Ruiz,Calle Luna 1,N08,Efectivo
+P009,R10,La Italiana,55.0,C09,Elena,Sánchez,C/ Almagro 19,N09,Tarjeta
+P010,R12,El Griego,12.5,C10,Pablo,Castro,Av. de la Luz 10,N10,Tarjeta
+P011,R11,Burger King,17.8,C11,Isabel,Díaz,Calle Nueva 45,N11,Efectivo
+P012,R13,Tacos Loco,33.4,C12,Jorge,Moreno,Paseo de Gracia 2,N12,Tarjeta
+P013,R10,La Italiana,20.0,C13,Carmen,Álvarez,C/ Alcalá 60,N13,Efectivo
+P014,R12,El Griego,14.7,C14,Rafael,Navarro,Plaza España 1,N14,Tarjeta
+P015,R11,Burger King,26.5,C15,Patricia,Torres,Calle Gran Vía 33,N15,Efectivo
+P016,R13,Tacos Loco,38.9,C16,Ángel,Vázquez,Av. América 40,N16,Tarjeta
+P017,R10,La Italiana,11.2,C17,Verónica,Ramos,C/ Atocha 9,N17,Efectivo
+P018,R12,El Griego,29.99,C18,Ricardo,Jiménez,Ronda de Toledo 14,N18,Tarjeta
+P019,R11,Burger King,16.0,C19,Teresa,Molina,Paseo de la Castellana 50,N19,Efectivo
+P020,R13,Tacos Loco,45.25,C20,Gabriel,Ortiz,Calle Fuencarral 72,N20,Tarjeta
+P021,R10,La Italiana,19.9,C21,Paula,Herrera,Av. de Europa 5,N21,Efectivo
+P022,R12,El Griego,13.5,C22,Manuel,Gil,C/ Toledo 11,N22,Tarjeta
+P023,R11,Burger King,24.0,C23,Andrea,Serrano,Plaza del Sol 8,N23,Efectivo
+P024,R13,Tacos Loco,31.6,C24,Fernando,Reyes,Paseo del Prado 3,N24,Tarjeta
+P025,R10,La Italiana,18.2,C25,Lucía,Flores,Calle Velázquez 28,N25,Efectivo
+P026,R12,El Griego,21.9,C26,Alejandro,Cruz,Av. Mediterráneo 100,N26,Tarjeta
+P027,R11,Burger King,10.5,C27,Nuria,Prieto,Ronda de Segovia 17,N27,Efectivo
+P028,R13,Tacos Loco,35.75,C28,Adrián,Méndez,C/ Goya 42,N28,Tarjeta
+P029,R10,La Italiana,14.99,C29,Sara,Guerrero,Paseo de la Florida 6,N29,Efectivo
+P030,R12,El Griego,27.0,C30,Emilio,León,Calle Bailén 2,N30,Tarjeta
+P031,R11,Burger King,19.5,C31,Diana,Cano,Av. del Manzanares 31,N31,Efectivo
+P032,R13,Tacos Loco,42.8,C32,Roberto,Peña,Plaza Mayor 16,N32,Tarjeta
+P033,R10,La Italiana,23.3,C33,Marta,Arias,C/ Barquillo 1,N33,Efectivo
+P034,R12,El Griego,15.9,C34,Felipe,Vidal,Ronda de Atocha 20,N34,Tarjeta
+P035,R11,Burger King,11.9,C35,Cristina,Blanco,Paseo de Recoletos 5,N35,Efectivo
+P036,R13,Tacos Loco,30.25,C36,Alberto,Romero,Calle Lagasca 55,N36,Tarjeta
+P037,R10,La Italiana,16.4,C37,Alicia,Hidalgo,Av. de Buenos Aires 12,N37,Efectivo
+P038,R12,El Griego,28.75,C38,Hugo,Marín,C/ Claudio Coello 88,N38,Tarjeta
+P039,R11,Burger King,20.5,C39,Eva,Rubio,Plaza Castilla 25,N39,Efectivo
+P040,R13,Tacos Loco,48.0,C40,Iván,Soto,Paseo de Extremadura 7,N40,Tarjeta
+P041,R10,La Italiana,24.99,C41,Julia,Santos,Calle Ponzano 4,N41,Efectivo
+P042,R12,El Griego,17.2,C42,Rubén,Lozano,Av. de Oporto 18,N42,Tarjeta
+P043,R11,Burger King,13.0,C43,Esther,Calvo,C/ Bravo Murillo 90,N43,Efectivo
+P044,R13,Tacos Loco,36.5,C44,Javier,Ortega,Ronda de Nª Señora,N44,Tarjeta
+P045,R10,La Italiana,19.1,C45,Beatriz,Garrido,Paseo de la Chopera 3,N45,Efectivo
+P046,R12,El Griego,25.4,C46,Daniel,Herrero,Calle Fernández de los Ríos,N46,Tarjeta
+P047,R11,Burger King,14.5,C47,Olga,Ferrer,Av. de la Albufera 1,N47,Efectivo
+P048,R13,Tacos Loco,39.0,C48,Vicente,Diez,C/ Princesa 10,N48,Tarjeta
+P049,R10,La Italiana,22.15,C49,Lorena,Ibañez,Plaza del Dos de Mayo,N49,Efectivo
+P050,R12,El Griego,16.9,C50,Samuel,Vela,Paseo de los Melancólicos,N50,Tarjeta

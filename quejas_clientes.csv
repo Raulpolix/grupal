@@ -1,0 +1,9 @@
+ID_Queja,ID_Pedido,ID_Cliente,Tipo_Queja,Gravedad,Descripcion,Fecha
+Q001,P001,C01,Comida_fria,Media,"La pizza llegó fría y la masa estaba dura","2024-01-15 14:30"
+Q002,P003,C03,Falta_articulo,Baja,"Faltaban las papas del combo","2024-01-15 15:15"
+Q003,P007,C07,Retraso_extremo,Alta,"Llegó 1 hora tarde, comida completamente fría","2024-01-15 16:45"
+Q004,P012,C12,Comida_equivocada,Media,"Pedí hamburguesa y llegó una pizza","2024-01-15 17:20"
+Q005,P015,C15,Mal_estado,Alta,"El repartidor manejaba erraticamente, comida derramada","2024-01-15 18:10"
+Q006,P018,C18,Actitud_repartidor,Media,"El repartidor fue grosero al entregar","2024-01-15 19:05"
+Q007,P022,C22,Falta_pago,Baja,"No me devolvieron el cambio completo","2024-01-15 20:30"
+Q008,P025,C25,Comida_danada,Alta,"El envase estaba roto y se derramó la salsa","2024-01-15 21:15"

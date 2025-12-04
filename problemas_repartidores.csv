@@ -1,0 +1,7 @@
+ID_Problema,ID_Repartidor,Tipo_Problema,Gravedad,Descripcion,Costo_Reparacion,Fecha
+PR001,REP01,Accidente_transito,Alta,"Choque leve con otro vehículo",150.00,"2024-01-15 12:30"
+PR002,REP02,Problema_mecanico,Media,"Pinchazo de rueda en camino",25.00,"2024-01-15 13:45"
+PR003,REP03,Problema_salud,Baja,"Malestar estomacal durante ruta",0.00,"2024-01-15 14:20"
+PR004,REP01,Perdida_pedido,Alta,"Confusión de direcciones, pedido no entregado",35.50,"2024-01-15 15:30"
+PR005,REP02,Problema_tecnologico,Media,"App dejó de funcionar",0.00,"2024-01-15 16:10"
+PR006,REP03,Problema_cliente,Alta,"Cliente no estaba en la dirección",15.00,"2024-01-15 17:25"
